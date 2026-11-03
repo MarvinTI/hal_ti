@@ -1,29 +1,3 @@
 name: hal_ti
 build:
   cmake: .
-  kconfig: zephyr/Kconfig
-  settings:
-    dts_root: .
-
-package-managers:
-  pip:
-    requirement-files:
-      - zephyr/requirements.txt
-
-blobs:
-  # TIFS (TI Foundational Security) firmware for AM62Lx SoC
-  - path: ti-sysfw/ti-fs-firmware-am62lx-hs-enc.bin
-    sha256: 1a420bd60eb158f4e6d8f345bde5131811ca6f88d6476afbce90929e032109ff
-    type: img
-    version: '12.01.00.06'
-    license-path: zephyr/blobs/LICENSE.ti
-    url: https://github.com/TexasInstruments/ti-linux-firmware/raw/12.01.00.06/ti-sysfw/ti-fs-firmware-am62lx-hs-enc.bin
-    description: "TIFS (TI Foundational Security) firmware for AM62Lx SoC"
-
-  - path: ti-sysfw/ti-fs-firmware-am62lx-hs-cert.bin
-    sha256: d0931a3e7295f91195c0a947185811817929a4549ff69a112b7e32c5271dc7dd
-    type: img
-    version: '12.01.00.06'
-    license-path: zephyr/blobs/LICENSE.ti
-    url: https://github.com/TexasInstruments/ti-linux-firmware/raw/12.01.00.06/ti-sysfw/ti-fs-firmware-am62lx-hs-cert.bin
-    description: "TIFS inner certificate for AM62Lx SoC"
